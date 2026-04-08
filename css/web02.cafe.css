@@ -1,0 +1,121 @@
+h1,h2{
+    color: sienna ;
+}
+
+/*table {
+    border: 1px solid black ;
+}*/
+
+/* table { 
+    width: 300px ; 
+    height: 250px ;
+}  */
+
+td,th {
+    width: 100px ;
+    height: 30px ;
+   /* border: 2px solid black ;*/
+    border-bottom: 2px solid black ;
+}
+
+table {
+    caption-side: bottom ;
+    text-align: center ;
+    border-collapse: collapse ;
+    font-size: 18px ;
+}
+
+.cap {
+    text-align: right ;
+    font-size: 12px ;
+    font-weight: 500 ;
+}
+
+h2 {
+    text-decoration: underline;
+    text-align: center ;
+    height: 70px;
+    background-color: rgb(97,60,12);
+    color: white;
+    line-height: 70px;
+    text-transform: lowercase;
+    letter-spacing: 10px;
+}
+
+thead {
+    background-color: rgb(169, 82, 42);
+}
+
+tfoot {
+    background-color: rgb(194, 98, 54);
+    font-size: small ;
+    font-style: italic ;
+}
+
+ .jua-regular {
+  font-family: "Jua", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+td {
+    font-size: 0.6rem    ;
+}
+
+.tea {
+    float: left;
+    margin-right: 30px;
+}
+
+p {
+    line-height: 30px;
+}
+
+h1 {
+    text-shadow: -5px 5px 5px burlywood ;
+}
+
+.gaemok{
+    font-size: 18px;
+}
+
+
+#desert {
+    font-size: small;
+}
+
+.thead {
+    background-color: antiquewhite;
+}
+
+form {
+    line-height: 2;
+}
+
+fieldset {
+    width:400px;
+    margin-bottom:20px;
+}
+
+textarea {
+    resize: none;
+    vertical-align:top;
+}
+
+button {
+    width:200px;
+    height:50px;
+    border:none;
+    border-radius:10px;
+    font-weight:bold;
+    font-size:18px;
+    background-color: antiquewhite;
+}
+/* 속성 선택자 */
+[type="range"] {
+    accent-color: skyblue;
+}
+
+#name:focus, #tel:focus {
+    background-color: yellow;
+}

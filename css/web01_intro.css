@@ -1,0 +1,34 @@
+body {
+    background-color: azure;
+} 
+
+* {
+    font-family: "나눔명조";
+ } 
+
+ .accent {
+    background-color: white;
+ } 
+
+ #introduce {
+    margin-top: 80px;
+    color: blue !important;
+ } 
+
+ #introduce {
+   color: red;
+ }
+
+ ul {
+   list-style-type: None;
+   padding-left: 10px ;
+ }
+
+ dl {
+   padding-left: 10px ;
+ }
+
+ #proflie{
+   list-style-type: upper-roman;
+   list-style-position: inside;
+ }

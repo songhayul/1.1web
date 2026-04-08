@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대소고 커피숍</title>
+    <link rel="stylesheet" href="../css/web02.cafe.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="jua-regular"> <i class="fi fi-sr-mug-hot-alt"> </i>DGSW 카페</h1>
+    <p>바쁜 하루 중 잠시 숨을 고를 수 있는 곳 DGSW 카페입니다.<br>
+    정성껏 내린 커피와 함께 당신만의 소중한 시간을 채워보세요.</p>
+    <hr>
+    <h2>MENU</h2>
+    <!-- 메뉴 안내 -->
+    <table class="tea">
+        <caption class="cap">카페 메뉴 정보</caption>
+        <colgroup>
+            <col style="background-color: antiquewhite ;">
+            <col>
+            <col>
+        </colgroup>
+        <thead>
+            <tr>
+                <th>구분</th>
+                <th>메뉴명</th>
+                <th>가격</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">coffee</td>
+                <td>아메리카노</td>
+                <td>2,500원</td>
+            </tr>
+            <tr>
+                <td>카페라떼</td>
+                <td>3,500원</td>
+            </tr>
+            <tr>
+                <td rowspan="2">non-coffee</td>
+                <td>레몬에이드</td>
+                <td>4,500원</td>
+            </tr>
+            <tr>
+                <td>망고스무디</td>
+                <td>5,500원</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">Hot/cold 선택 가능</td>
+            </tr>
+        </tfoot>
+    </table>
+    <table id="desert">
+        <caption class="cap">카페 메뉴 정보</caption>
+        <thead id="thead">
+            <tr class="gaemok">
+                <th>구분</th>
+                <th>메뉴명</th>
+                <th>가격</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2" class="thead">bread</td>
+                <td>두바이 곰보빵</td>
+                <td>5,500원</td>
+            </tr>
+            <tr>
+                <td>매콤 달콤<br> 불닭 소금빵</td>
+                <td>4,500원</td>
+            </tr>
+            <tr>
+                <td rowspan="2" class="thead">cake</td>
+                <td>두바이 초코 케잌</td>
+                <td>8,500원</td>
+            </tr>
+            <tr>
+                <td>생크림 케잌</td>
+                <td>7,000원</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="3">small/midium/large 선택 가능</td>
+            </tr>
+        </tfoot>
+    </table>
+
+    <a href="web.03.cafe.html" target="_blank">
+    <!-- <input type="button" value="주문하러 가기"> -->
+        <input type="image" src="../images/req.png" width="150px" alt="주문하러 가기">
+    </a>
+</body>
+</html>

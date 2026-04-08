@@ -1,0 +1,70 @@
+table,th,td {
+    border: 1px solid black ;
+    border-collapse: collapse ;
+    height:50px;
+    width:1300px;
+    padding: 10px;
+    text-align: center;
+}
+
+tfoot {
+    text-align: center;
+}
+
+form {
+    line-height: 25px;
+}
+
+fieldset {
+    margin-inline: 120px;
+    margin-bottom:20px;
+    text-align: center;
+}
+
+#sin {
+    text-align: center;
+}
+
+#gi {
+    text-align:center;
+    background-color: rgba(255, 255, 0, 0.687);
+    padding: 30px;
+    width:1110px;
+    margin-left:120px;
+    margin-right:120px;
+}
+
+button {
+    width:200px;
+    height:30px;
+    margin: 5px;
+    text-align: center;
+    background-color: rgba(255, 255, 0, 0.667);
+}
+
+textarea {
+    vertical-align:top;
+    resize: none;
+}
+
+.b_align {
+    text-align: center;
+}
+
+.L {
+    background-color: rgba(255, 255, 0, 0.711);
+    width: 110px;
+}
+
+#Y {
+    background-color: rgba(255, 255, 0, 0.711);
+    width:130px;
+}
+h2 {
+    background-color: rgba(255, 255, 0, 0.711);
+    width: 280px;
+}
+
+th {
+    background-color: antiquewhite;
+}

@@ -1,0 +1,140 @@
+@font-face {
+    font-family: 'OngleipParkDahyeon';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+h1 {
+    font-family: 'OngleipParkDahyeon';
+}
+
+#head {
+    text-align: center;
+    background-color: antiquewhite;
+    padding: 10px;
+}
+
+#main {
+    text-align: center;
+    background-color: #fef0bf;
+}
+.section {
+    border: 1px solid gray;
+    /* border-style: solid dotted dashed double; 상 우 하 좌 순서*/
+    width: 300px; 
+    height: 470px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: content-box;
+    box-shadow: -2px 2px 4px 2px gray; /* inset 사용 시 안쪽 그림자 생성 */
+    border-radius: 12px;
+    text-align: center;
+    /* border-top: dotted; 원하는 부분만 사용가능 (none 사용으로 원하는 부분 지우기도 가능) */
+    /* border-bottom-color: red; */
+    /* border-width: 5px 10px 15px 20px; */
+    /* float: left; */
+    display: inline-block;
+    vertical-align: top;    
+}
+
+.image {
+    border: 1px dotted black;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 30px auto;
+    /* border-bottom-right-radius: 40px;
+    border-bottom-right-radius: 40px; */
+    padding: 10px;
+
+}
+
+.col {
+    background-color: rgb(253, 244, 147);
+    font-weight: bold;
+}
+
+#cleancode_img {
+    background-image: url(../images/cleancode.jpg);
+    background-size: cover;
+    background-origin: border-box;
+    /* background-repeat: no-repeat; */  
+    /* background-clip: border-box; */
+}
+
+#namiya_img {
+    background-image: url(../images/namiya.jpg);
+    background-size: cover;
+    background-origin: content-box;
+    /* background-repeat: no-repeat; */
+    /* background-clip: content-box; */
+}
+
+#kite_img {
+    background-image: url(../images/thekiterunner.jpg);
+    background-size: cover;
+    background-origin: padding-box;
+    /* background-repeat: no-repeat; */
+    /* background-clip: padding-box; */
+}
+
+#cleancode {
+    background: linear-gradient(to left, #f6d365, #fda085);
+    margin: 20px;
+    /* float: left; */
+}
+
+#namiya {
+    background: linear-gradient(to bottom right, #e9defa, #fdfcdb);
+    margin: 20px;
+    /* float: right; */
+}
+
+#kite {
+    background-image: linear-gradient(60deg, #a8edea, #fed6e3);
+    margin: 20px;
+    /* clear: both; */
+}
+
+/* #test_grad {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle at 30% 35%, white , blue);
+} */
+
+#nav > ul {
+    list-style: none;
+    text-align: center;
+}
+
+#nav ul li {
+    display: inline-block;
+    border: 1px solid black;
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    /* padding-top: 10px; 이 것도 괜찮지만 line-height가 더 보기 좋고 쓸만함*/
+    line-height:40px;
+    font-size: 18px;
+    margin: 0px 5px;
+    background-color: #fddfe6;
+}
+
+#nav a {
+    display: block;
+}
+
+#nav a:link, a:visited{
+    text-decoration: none;
+    color: black;
+}
+
+#nav a:hover {
+    background-color: #e9defa;
+}
+
+#nav a:active {
+    background-color: rgb(200, 201, 199);
+}

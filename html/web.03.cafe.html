@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>대소고 카페</title>
+    <link rel="stylesheet" href="../css/web02.cafe.css">
+    <link rel='stylesheet' href='https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1 class="jua-regular"> <i class="fi fi-sr-mug-hot-alt"> </i>대소고 카페</h1>
+    <h2>주문서 작성</h2>
+    <form>
+        <fieldset>
+            <legend>주문자 정보</legend>
+            <label>주문자 이름 <input id="name" type="text" size="8" maxlength="10" required autofocus></label> <br>
+            <label>연락처 <input id="tel" type="tel" value="010-"></label> <br>
+            <label>이메일 <input type="email"></label>
+        </fieldset>
+        
+        <fieldset>
+            <legend>수령 방법 및 시간</legend>
+            <label>수령 방식 
+                <label><input type="radio" name="recieve" value="pick" checked> 픽업 </label> <!--checked는 미리 선택된 상태로 만들기 위해 사용-->
+                <label><input type="radio" name="recieve" value="deli"> 배달 </label>
+            </label> <br>
+            <label>픽업 날짜 <input type="date"></label> <br>
+            <label>픽업 시간 <input type="time"></label> <!--datetime-local을 사용하면 한 칸에 년도 월 일 시간 다 가능-->
+        </fieldset>
+
+        <fieldset>
+            <legend>메뉴 및 상세 옵션</legend>
+            <label>주문 메뉴 
+                <select size="1" multiple>
+                    <option value="ameri" selected>아메리카노</option>
+                    <option value="latte">카페라떼</option>
+                    <option value="lemon">레몬에이드</option>
+                    <option value="mango">망고스무디</option>
+                </select>
+            </label> <br>
+            <label>hot/cold 
+                <label><input type="radio" name="ondo" value="hot"> hot </label>
+                <label><input type="radio" name="ondo" value="cold"> cold </label>
+            </label> <br>
+            <label>얼음의 양 <input type="range" value="2" min="0" max="10" step="2"></label><br>
+            <label>추가 옵션 
+                <label><input type="checkbox" name="option" value="shot" checked> 샷 추가 </label>
+                <label><input type="checkbox" name="option" vlaue="milk"> 우유 추가 </label>
+                <label><input type="checkbox" name="option" vlaue="cream"> 휘핑크림 추가</label>
+            </label> <br>
+            <label>주문 수량 <input type="number" value="1" min="0" max="10" step="1"></label> 
+        </fieldset> 
+
+        <fieldset>
+            <legend>기타 요청 사항</legend>
+            <label>요청사항 
+                <textarea rows="3" cols="10"></textarea>
+            </label><br>
+            <label>쿠폰 코드 <input type="search"></label><br><!--검색창에서 많이 쓰임-->
+            <label>비밀번호 (주문 확인용) <input type="password"></label> 
+        </fieldset>
+
+        <!--<input type="submit" value="주문하기">
+        <input type="reset" value="취소하기">
+        <a href="web02.cafe.html" target="blank">
+            <input type="button" value="이전 페이지로 돌아가기">
+        </a>-->
+        <button type="submit">주문하기</button>
+        <button type="reset">취소하기</button>
+        <a href="web02.cafe.html" target="blank">
+            <button type="button">이전페이지로 돌아가기</button>
+        </a>
+        <p>만일 수령한 상품에 문재가 있다면 즉시 반품 신청해주세요<br>
+            반품 신청시 상품의 상태를 사진으로 첨부하세요</p>
+        <input type="file">
+    </form> 
+</body>
+</html>
